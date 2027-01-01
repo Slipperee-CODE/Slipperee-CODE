@@ -4,4 +4,4 @@ Hi there, I'm Cai! I enjoy teaching, learning, making things (currently this is 
 
 I'm currently pursuing a B.A. in Electrical Engineering & Computer Science at UC Berkeley and having a great time while doing so! I'm also a TA for [CS61A](https://cs61a.org/) (UC Berkeley's flagship intro to CS class) and teach students how to build their first combat robotics as a part of [Combat Robotics at Berkeley](https://combatrobotics.studentorg.berkeley.edu/).
 
-You can email me at [cai_scheidler@berkeley.edu](mailto:cai_scheidler@berkeley.edu).
+Feel free to reach out to me at [cai_scheidler@berkeley.edu](mailto:cai_scheidler@berkeley.edu).
