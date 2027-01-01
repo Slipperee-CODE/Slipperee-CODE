@@ -1,4 +1,4 @@
-![Berkeley Bot Bash 2026 feat. me!](github_crb.png)
+![Berkeley Bot Bash 2026 feat. me!](github_crb_v2.png)
 
 Hi there, I'm Cai! I enjoy teaching, learning, making things (currently this is mainly combat robots), and juggling.
 
